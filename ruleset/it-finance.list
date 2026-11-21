@@ -7,3 +7,28 @@ DOMAIN,bunq-prod-model-storage-public.s3.eu-central-1.amazonaws.com
 # Sentry 错误上报
 DOMAIN,o438986.ingest.sentry.io
 
+# ==================== 意大利 Satispay ====================
+# 一、Satispay 官方网站及全部业务子域名
+DOMAIN-SUFFIX,satispay.com
+# 二、Satispay 专属 AWS WAF 安全验证
+DOMAIN,8a3acaf99055.eu-west-1.sdk.awswaf.com
+DOMAIN,8a3acaf99055.acee57a1.eu-west-1.token.awswaf.com
+# 三、Satispay 专属 AWS S3 资源
+DOMAIN,public-satispay-com.s3.eu-west-1.amazonaws.com
+DOMAIN,public-satispay-com.s3.amazonaws.com
+DOMAIN,rekognition-satispay-com.s3.eu-west-1.amazonaws.com
+DOMAIN,consumer-investment-satispay-com.s3.eu-west-1.amazonaws.com
+DOMAIN,consumer-gateway-satispay-com.s3.eu-west-1.amazonaws.com
+# 四、AppsFlyer 应用专属标识
+DOMAIN,yanthx.launches.appsflyersdk.com
+# 五、Sentry 错误监控
+DOMAIN,o4509786067697664.ingest.de.sentry.io
+# 六、Satispay 客服
+DOMAIN,satispaysupport.zendesk.com
+# 七、Botpress 客服聊天
+DOMAIN,webchat.botpress.cloud
+DOMAIN,cdn.botpress.cloud
+DOMAIN,files.bpcontent.cloud
+# 八、Innovatrics 身份验证相关服务
+DOMAIN,metrics.innovatrics.com
+# ==================== 结束 ====================
