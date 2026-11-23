@@ -41,3 +41,30 @@ DOMAIN,graph.facebook.com
 DOMAIN,b-www.facebook.com
 # Meta CDN
 DOMAIN-SUFFIX,fbcdn.net
+
+# ==================== 美国 ShopBack 返现平台 ====================
+# 一、ShopBack 官方网站及业务接口
+DOMAIN-SUFFIX,shopback.com
+# 二、ShopBack App 网关
+DOMAIN,gateway.goshopback.com
+# 三、ShopBack 专属图片及静态资源
+# 已由 shopback.com 后缀规则覆盖
+# 四、ShopBack 返现跳转及追踪
+DOMAIN,shopback.go2cloud.org
+# 五、AppsFlyer ShopBack App 专属接口
+DOMAIN,kiu57c.cdn-settings.appsflyersdk.com
+DOMAIN,kiu57c.conversions.appsflyersdk.com
+DOMAIN,kiu57c.gcdsdk.appsflyersdk.com
+DOMAIN,kiu57c.inapps.appsflyersdk.com
+DOMAIN,kiu57c.launches.appsflyersdk.com
+DOMAIN,kiu57c.pia.appsflyersdk.com
+# 六、ShopBack 专属 Forter 风控资源
+DOMAIN,26448e6165b56a17b6f8f016b4f24e3e93b371538-4ad891ea55c5.cdn.forter.com
+DOMAIN,a96ead4874ac4d759e4026f70829b890-adf0901f1861.cdn.forter.com
+DOMAIN,adf0901f1861.cdn4.forter.com
+DOMAIN,4ad891ea55c5.cdn4.forter.com
+# 七、ShopBack 专属 Sentry 错误监控
+DOMAIN,o27075.ingest.us.sentry.io
+# 八、ShopBack 专属 UseButton 服务
+DOMAIN,app-55edf9634dc72408.mobileapi.usebutton.com
+# ==================== 结束 ====================
