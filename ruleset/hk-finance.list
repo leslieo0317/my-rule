@@ -49,3 +49,23 @@ DOMAIN-SUFFIX,xiaohu8.com
 DOMAIN-SUFFIX,zhijianfengyi.cn
 DOMAIN-SUFFIX,zhijianfengyi.com
 # ==================== 结束 ====================
+
+# ==================== 香港复星国际证券 / 星财富 ====================
+# 一、复星财富官方官方网站
+DOMAIN-SUFFIX,fosunwealth.com
+DOMAIN-SUFFIX,fosunwealth.hk
+# 二、星财富 App 核心业务 API
+DOMAIN-SUFFIX,fosunhanig.com
+# 三、复星财富 App 静态资源及 CDN
+DOMAIN-SUFFIX,mfosunhani.com
+# 四、行情数据及市场行情服务
+DOMAIN-SUFFIX,fswchains.com
+# 五、星财富 H5 及相关业务页面
+DOMAIN-SUFFIX,fotechwealth.com
+DOMAIN-SUFFIX,fotechwealth.com.cn
+# 六、复星官方证券资料及文件服务
+DOMAIN-SUFFIX,fosunxcf.com
+# 七、星财富官方 App 下载及备用交易入口
+DOMAIN-SUFFIX,fosunxcz.com
+
+# ==================== 结束 ====================
