@@ -183,3 +183,33 @@ DOMAIN,kycdev-hyperverge-co.s3.ap-south-1.amazonaws.com
 DOMAIN,hv-central-config.s3.ap-south-1.amazonaws.com
 # 七、PDAX 专属 Sentry 错误监控
 DOMAIN,o435277.ingest.us.sentry.io
+
+# ==========================================
+# 菲律宾 GCash (com.globe.gcash.android)
+# 更新时间: 2026-11-30
+# ==========================================
+
+# --- 1. 官方主品牌及母公司 Mynt 核心业务域名 ---
+DOMAIN-SUFFIX,gcash.com
+DOMAIN-SUFFIX,mynt.xyz
+DOMAIN-SUFFIX,mynt.com.ph
+# --- 2. 蚂蚁集团 / Alipay+ 东南亚技术底座与小程序生态 (抓包证实) ---
+DOMAIN-SUFFIX,alipayplus.com
+DOMAIN-SUFFIX,alipayplus-amcs.com
+DOMAIN-SUFFIX,alipay-eco.com
+DOMAIN,iclientgw-sea.alipay.com
+DOMAIN,imdap-sea.alipay.com
+DOMAIN,imgs-ac.alipay.com
+DOMAIN,ns1.alipay.com
+DOMAIN,gw.zamcs.com
+# --- 3. 合作银行直连接口 (抓包证实) --
+# --- 4. 第三方专属项目与云存储端点 (抓包证实) ---
+# GCash 专属 AWS S3 存储桶 (亚太新加坡区域)
+DOMAIN,m-gcash-com.s3.ap-southeast-1.amazonaws.com
+# AppsFlyer 归因分析 (yrrepv 为 GCash 专属应用标识)
+DOMAIN,yrrepv.launches.appsflyersdk.com
+DOMAIN,yrrepv.inapps.appsflyersdk.com
+# Appdome 应用安全防护与反欺诈风控 (已证实与 GCash 业务强相关)
+DOMAIN,analytics.appdome.com
+# CleverTap 新加坡节点推送与用户触达 (无法确认是否独享，但负责钱包消息触达，建议保留)
+DOMAIN,sg1.clevertap-prod.com
