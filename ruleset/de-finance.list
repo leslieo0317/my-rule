@@ -3,3 +3,27 @@
 DOMAIN-SUFFIX,coinbase.com
 DOMAIN-SUFFIX,cb-device-intelligence.com
 DOMAIN,www.deribit.com
+
+# ==========================================
+# 德区 Paysafe / PaysafeCard (at.paysafecard.android)
+# 更新时间: 2026-12-01
+# ==========================================
+# --- 1. 官方主品牌及母公司 Paysafe 集团核心域名 ---
+DOMAIN-SUFFIX,paysafecard.com
+DOMAIN-SUFFIX,paysafecash.com
+DOMAIN-SUFFIX,paysafe.com
+# --- 2. 3DS 支付验证与身份认证服务 (抓包证实) ---
+# Modirum 3-D Secure 交易与卡验证服务
+DOMAIN,ds01.id.modirum.com
+DOMAIN,as01.id.modirum.com
+# --- 3. 第三方专属项目端点与安全风控 (抓包证实) ---
+# Salesforce Marketing Cloud 专属租户端点
+DOMAIN,mcffg48yszjybhmnhttcmf9b-jl4.device.marketingcloudapis.com
+# LiveLike 专属互动与会员功能端点
+DOMAIN,paysafe.livelikeapp.com
+# LexisNexis ThreatMetrix 设备指纹与反欺诈风控 (Paysafe 专属子域前缀 yihmu* 含动态哈希，建议保留特征规则)
+DOMAIN,eu-aa.online-metrix.net
+DOMAIN,h-sdk.online-metrix.net
+DOMAIN,h64.online-metrix.net
+DOMAIN-SUFFIX,e.aa.online-metrix.net
+
