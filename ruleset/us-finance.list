@@ -68,3 +68,30 @@ DOMAIN,o27075.ingest.us.sentry.io
 # 八、ShopBack 专属 UseButton 服务
 DOMAIN,app-55edf9634dc72408.mobileapi.usebutton.com
 # ==================== 结束 ====================
+
+# ==========================================
+# 美区 Remitly (com.remitly.androidapp)
+# 更新时间: 2026-12-02
+# =========================================
+# --- 1. 官方主品牌与核心业务域名 ---
+DOMAIN-SUFFIX,remitly.com
+DOMAIN-SUFFIX,remitly.io
+# --- 2. 核心支付通道 (Stripe 银行卡/借记卡扣款结算，抓包证实) ---
+# 注：如路由器另有全局或独立 Stripe 规则，可避免冲突；否则建议保留以保障汇款扣款顺畅
+DOMAIN-SUFFIX,stripe.com
+DOMAIN-SUFFIX,stripe.network
+# --- 3. 反欺诈风控与设备指纹 (抓包证实) ---
+# Sardine.ai 实时反欺诈与设备安全风控 (含专属会话子域 h49edf2myr5dhal0y92yn0m5if0vlfbl.d.sardine.ai)
+DOMAIN,api.sardine.ai
+DOMAIN,p.sardine.ai
+DOMAIN,h49edf2myr5dhal0y92yn0m5if0vlfbl.d.sardine.ai
+# Sift Science 交易风险评估网关
+DOMAIN,api3.siftscience.com
+# --- 4. 第三方专属项目与业务端点 (抓包证实) ---
+# Sentry 专属错误与异常监控项目 (组织/项目 ID: o438986)
+DOMAIN,o438986.ingest.sentry.io
+# AppsFlyer 专属应用归因分析 (应用 ID: 5v5l9b)
+DOMAIN,5v5l9b.launches.appsflyersdk.com
+DOMAIN,5v5l9b.inapps.appsflyersdk.com
+# Braze 消息推送与客户触达 (美东节点 iad-01，无法确认独享但负责汇款状态通知，建议保留)
+DOMAIN,sdk.iad-01.braze.com
