@@ -176,3 +176,14 @@ DOMAIN,www.digitalcardservice.com
 DOMAIN,pm3rnz.cdn-settings.appsflyersdk.com
 DOMAIN,pm3rnz.launches.appsflyersdk.com
 # ==================== 结束 ====================
+
+# =========================
+# Lava
+# Package: com.lavamobile
+# =========================
+# Lava Mainnet / API
+DOMAIN-SUFFIX,lava.xyz
+# Lava gRPC-Web
+DOMAIN,grpcweb.mainnet.lava.xyz
+# Card / Wallet infrastructure
+DOMAIN,mpp.prd.meawallet.app
