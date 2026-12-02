@@ -86,17 +86,6 @@ DOMAIN-SUFFIX,topcashback.co.uk
 # TopCashback CDN
 DOMAIN-SUFFIX,tcb-cdn.com
 
-# =========================
-# Lava
-# Package: com.lavamobile
-# =========================
-# Lava Mainnet / API
-DOMAIN-SUFFIX,lava.xyz
-# Lava gRPC-Web
-DOMAIN,grpcweb.mainnet.lava.xyz
-# Card / Wallet infrastructure
-DOMAIN,mpp.prd.meawallet.app
-
 # ==================== Cashi 英国区 ====================
 # Cashi 自有业务接口
 DOMAIN-SUFFIX,cashi.com
