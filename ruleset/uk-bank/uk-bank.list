@@ -187,3 +187,38 @@ DOMAIN-SUFFIX,lava.xyz
 DOMAIN,grpcweb.mainnet.lava.xyz
 # Card / Wallet infrastructure
 DOMAIN,mpp.prd.meawallet.app
+
+# ==========================================
+# 英区 Zable (com.levelcard)
+# 更新时间: 2026-12-03
+# ==========================================
+
+# --- 1. 官方主品牌及母公司 Lendable 核心业务域名 ---
+DOMAIN-SUFFIX,zable.co.uk
+DOMAIN-SUFFIX,lendable.co.uk
+# 母公司 Lendable 专属 React Native CodePush 热更新服务 (抓包证实)
+DOMAIN,lendable.codepush.pro
+# --- 2. 银行账户直连与还款网关 (TrueLayer 英国开放银行，抓包证实) ---
+# 注：负责 Zable 绑定英国银行账户与 Open Banking 还款授权，建议保留；如另有全局 TrueLayer 规则可合并
+DOMAIN-SUFFIX,truelayer.com
+DOMAIN,truelayer-client-logos.s3-eu-west-1.amazonaws.com
+DOMAIN,truelayer-public-assets.s3.amazonaws.com
+# --- 3. 虚拟卡与卡片安全组件 (Marqeta 发行商托管组件，抓包证实) ---
+# 负责查看卡号、CVV、PIN 码等敏感卡片信息的安全控件
+DOMAIN,widgets.marqeta.com
+# --- 4. 第三方专属项目与客服支持端点 (抓包证实) ---
+# Sentry 专属错误与异常监控项目 (项目 ID: o1305781)
+DOMAIN,o1305781.ingest.us.sentry.io
+# AppsFlyer 专属应用归因分析 (应用 ID: qaduyf)
+DOMAIN,qaduyf.cdn-settings.appsflyersdk.com
+DOMAIN,qaduyf.launches.appsflyersdk.com
+DOMAIN,qaduyf.inapps.appsflyersdk.com
+# Intercom 应用内官方客服与帮助中心 (含 Zable 专属工作区标识 gu7svw1k)
+DOMAIN,gu7svw1k-android.mobile-messenger.intercom.com
+DOMAIN,nexus-websocket-a.intercom.io
+DOMAIN,api-iam.intercom.io
+DOMAIN,widget.intercom.io
+DOMAIN,intercom.help
+DOMAIN,static.intercomassets.com
+DOMAIN,downloads.intercomcdn.com
+DOMAIN,js.intercomcdn.com
