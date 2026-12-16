@@ -222,3 +222,22 @@ DOMAIN,intercom.help
 DOMAIN,static.intercomassets.com
 DOMAIN,downloads.intercomcdn.com
 DOMAIN,js.intercomcdn.com
+
+# ==========================================
+# 英区 Capital One UK (com.ie.capitalone.uk)
+# 更新时间: 2026-12-16
+# ==========================================
+# --- 1. 官方主品牌及英国核心业务域名 (抓包 + 官网核实) ---
+DOMAIN-SUFFIX,capitalone.co.uk
+# 公开资料核实的英国开放银行与集团安全认证补充域名 (按需保留，未跨区引入无关美区业务域)
+DOMAIN,open-banking.capitalone.co.uk
+# --- 2. 身份认证与反欺诈风控 (抓包 + 公开资料证实) ---
+# Callsign 专属租户端点 (t10 为 Capital One UK 在 Callsign 的专属租户编号，负责登录认证与交易防欺诈)
+DOMAIN,app.t10.callsign.com
+# --- 3. 第三方推送通知与深层链接 (抓包证实) ---
+# Urban Airship (Airship) 官方 App 推送与远程配置服务 (无法确认是否独享，但负责信用卡交易/安全推送，建议保留)
+DOMAIN,remote-data.urbanairship.com
+DOMAIN,device-api.urbanairship.com
+# Branch.io 应用深度链接与安全跳转 (无法确认是否独享，负责邮件/网页唤起 App 与风控归因，建议保留)
+DOMAIN,cdn.branch.io
+DOMAIN,api2.branch.io
