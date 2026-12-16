@@ -1,9 +1,4 @@
 
-# ==================== Coinbase 德国区 ====================
-DOMAIN-SUFFIX,coinbase.com
-DOMAIN-SUFFIX,cb-device-intelligence.com
-DOMAIN,www.deribit.com
-
 # ==========================================
 # 德区 Paysafe / PaysafeCard (at.paysafecard.android)
 # 更新时间: 2026-12-01
