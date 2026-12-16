@@ -275,3 +275,21 @@ DOMAIN,akzidf.inapps.appsflyersdk.com
 # 抓包中出现的专属 CloudFront 分发节点 (无法完全确认是否独享，按精确域名保留)
 DOMAIN,d1dwhf283nul1c.cloudfront.net
 DOMAIN,d1zfb4u6vjhmvx.cloudfront.net
+
+# ==========================================
+# Coinbase Wallet (org.toshi)
+# 更新时间: 2026-12-16
+# ==========================================
+# --- 1. 官方核心业务与钱包主域 (抓包 + 官网核实) ---
+# 覆盖 api.wallet.coinbase.com, chain-proxy.wallet.coinbase.com, go.wallet.coinbase.com,
+# keys.coinbase.com, graphql-base.coinbase.com, api.cdp.coinbase.com 等全部官方子域
+DOMAIN-SUFFIX,coinbase.com
+# --- 2. 第三方专属项目与深度链接端点 (抓包证实) ---
+# AppsFlyer 专属应用归因分析 (应用 ID: 4ejhdo，与 Coinbase 交易所主 App 的 akzidf 相互独立)
+DOMAIN,4ejhdo.cdn-settings.appsflyersdk.com
+DOMAIN,4ejhdo.launches.appsflyersdk.com
+DOMAIN,4ejhdo.inapps.appsflyersdk.com
+# Branch.io 深度链接与网页/DApp 唤起 (多商户共享，但负责钱包跳转与邀请链接，建议保留)
+DOMAIN,api2.branch.io
+DOMAIN,cdn.branch.io
+
