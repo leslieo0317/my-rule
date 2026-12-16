@@ -241,3 +241,37 @@ DOMAIN,device-api.urbanairship.com
 # Branch.io 应用深度链接与安全跳转 (无法确认是否独享，负责邮件/网页唤起 App 与风控归因，建议保留)
 DOMAIN,cdn.branch.io
 DOMAIN,api2.branch.io
+
+# ==========================================
+# 英区 Coinbase (com.coinbase.android)
+# 更新时间: 2026-12-16
+# ==========================================
+# --- 1. 官方主品牌、衍生品及自研风控域名 (抓包 + 官网核实) ---
+DOMAIN-SUFFIX,coinbase.com
+# Coinbase 自研设备指纹与安全风控主域 (抓包及公开资料证实)
+DOMAIN-SUFFIX,cb-device-intelligence.com
+# Deribit by Coinbase 衍生品与永续合约业务域 (Coinbase 收购整合，抓包证实)
+DOMAIN-SUFFIX,deribit.com
+# --- 2. 英国开放银行入金通道 (TrueLayer，抓包证实) ---
+# 负责英国 Faster Payments / 银行账户直连入金；如路由器另有独立 TrueLayer 规则可合并
+DOMAIN,providers-assets.truelayer.com
+DOMAIN,truelayer-provider-assets.s3.amazonaws.com
+# --- 3. 身份验证 (KYC) 与反欺诈风控 (抓包证实) ---
+# Persona 身份核验与证件上传服务
+DOMAIN-SUFFIX,withpersona.com
+# Sardine.ai 实时反欺诈与设备指纹 (含 13 个动态随机会话子域 *.d.sardine.ai)
+DOMAIN,api.sardine.ai
+DOMAIN,p.sardine.ai
+DOMAIN-SUFFIX,d.sardine.ai
+# Riskified 交易防欺诈与风控评估
+DOMAIN,c.riskified.com
+# --- 4. 第三方专属项目与云存储端点 (抓包证实) ---
+# Coinbase 专属 AWS S3 资产元数据与币种图标存储桶
+DOMAIN,asset-metadata-service-production.s3.amazonaws.com
+# AppsFlyer 专属应用归因分析 (应用 ID: akzidf)
+DOMAIN,akzidf.cdn-settings.appsflyersdk.com
+DOMAIN,akzidf.launches.appsflyersdk.com
+DOMAIN,akzidf.inapps.appsflyersdk.com
+# 抓包中出现的专属 CloudFront 分发节点 (无法完全确认是否独享，按精确域名保留)
+DOMAIN,d1dwhf283nul1c.cloudfront.net
+DOMAIN,d1zfb4u6vjhmvx.cloudfront.net
