@@ -192,7 +192,6 @@ DOMAIN,mpp.prd.meawallet.app
 # 英区 Zable (com.levelcard)
 # 更新时间: 2026-12-03
 # ==========================================
-
 # --- 1. 官方主品牌及母公司 Lendable 核心业务域名 ---
 DOMAIN-SUFFIX,zable.co.uk
 DOMAIN-SUFFIX,lendable.co.uk
@@ -293,3 +292,25 @@ DOMAIN,4ejhdo.inapps.appsflyersdk.com
 DOMAIN,api2.branch.io
 DOMAIN,cdn.branch.io
 
+# ==========================================
+# 英区 Credit Karma UK (com.creditkarma.mobile.international)
+# 更新时间: 2026-12-18
+# ==========================================
+# --- 1. 官方主品牌及英国核心业务域名 (抓包 + 官网核实) ---
+# 覆盖 www.creditkarma.co.uk, api.creditkarma.co.uk, accounts.creditkarma.co.uk,
+# sponge.creditkarma.co.uk 及官方帮助中心 help.creditkarma.co.uk
+DOMAIN-SUFFIX,creditkarma.co.uk
+# --- 2. 官方专属静态资源与图片 CDN (抓包证实) ---
+# Credit Karma 专属 Akamai 静态资源分发节点
+DOMAIN,creditkarmacdn-a.akamaihd.net
+# Credit Karma 专属 Imgix 图片与内容资源节点 (ck-content / intlck 国际版)
+DOMAIN,ck-content.imgix.net
+DOMAIN,intlck.imgix.net
+# --- 3. 母公司 Intuit 认证配置与日志端点 (抓包证实) ---
+# 精确匹配以避免干扰 QuickBooks / TurboTax 等其他 Intuit 系产品
+DOMAIN,authclient.config-cdn.a.intuit.com
+DOMAIN,logging.api.intuit.com
+# --- 4. 第三方深度链接服务 (抓包证实) ---
+# Branch.io 深度链接与邮件/网页唤起 App (多商户共享，建议保留以保障跳转正常)
+DOMAIN,api2.branch.io
+DOMAIN,cdn.branch.io
