@@ -217,3 +217,33 @@ DOMAIN,zapac2.zimperium.com
 DOMAIN,apmtd02-cdn.zimperium.com
 DOMAIN,edge.zimperium.com
 # ==================== 结束 ====================
+
+# ==========================================
+# 香港大象银行 EleBank (com.airstarbank.mobilebanking)
+# 更新时间: 2026-12-28
+# ==========================================
+# --- 1. 官方主品牌及曾用名(天星银行)核心业务域名 (抓包 + 官网核实) ---
+# 覆盖 app.elebank.com, card.elebank.com, api.platform.elebank.com, foss-hk.elebank.com,
+# cdn.wm.elebank.com, conn.broker.elebank.com, news.platform.elebank.com 等全部官方子域
+DOMAIN-SUFFIX,elebank.com
+# 曾用品牌天星银行遗留静态资源与企业网银域名 (抓包证实 static.platform.airstarbank.com)
+DOMAIN-SUFFIX,airstarbank.com
+# --- 2. 控股股东富途(Futu)共享理财、行情与静态资源接口 (抓包证实) ---
+# 注：仅采用精确 DOMAIN 匹配大象银行实际调用的端点，避免使用宽泛后缀劫持独立的富途牛牛/moomoo 规则
+DOMAIN,static.futunn.com
+DOMAIN,cdn.futustatic.com
+DOMAIN,j.futunn.com
+DOMAIN,api5.futunn.com
+DOMAIN,newsfile.futunn.com
+DOMAIN,newsimg.futunn.com
+DOMAIN,dedog-server.futunn.com
+DOMAIN,dedog-report.futunn.com
+DOMAIN,dedog-report-sec.futunn.com
+DOMAIN,dedog-report.moomoo.com
+# --- 3. 第三方专属项目与云通信/对象存储端点 (抓包 + 公开资料证实) ---
+# AppsFlyer 专属应用归因分析 (应用 ID: sfdyyy)
+DOMAIN,sfdyyy.launches.appsflyersdk.com
+# 富途/大象银行专属腾讯云应用与存储桶标识 (APPID: 1251001049 / IM SDKAppID: 1400001456 / COS: 10000538)
+DOMAIN,1251001049.trtcube-license.cn
+DOMAIN,1400001456l4c.my-imcloud.com
+DOMAIN,pubimg-10000538.picsh.myqcloud.com
