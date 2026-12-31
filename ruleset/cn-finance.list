@@ -247,3 +247,14 @@ DOMAIN,sfdyyy.launches.appsflyersdk.com
 DOMAIN,1251001049.trtcube-license.cn
 DOMAIN,1400001456l4c.my-imcloud.com
 DOMAIN,pubimg-10000538.picsh.myqcloud.com
+
+# Starryblu
+# Package: com.nextpls.starryblu
+# Starryblu
+DOMAIN-SUFFIX,starryblu.com
+# PandaRemit
+DOMAIN-SUFFIX,pandaremit.com
+# WoTransfer
+DOMAIN-SUFFIX,wotransfer.com
+# GeeTest verification
+DOMAIN,static.geetest.com
