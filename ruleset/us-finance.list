@@ -95,3 +95,6 @@ DOMAIN,5v5l9b.launches.appsflyersdk.com
 DOMAIN,5v5l9b.inapps.appsflyersdk.com
 # Braze 消息推送与客户触达 (美东节点 iad-01，无法确认独享但负责汇款状态通知，建议保留)
 DOMAIN,sdk.iad-01.braze.com
+
+#Tello
+DOMAIN-SUFFIX,tello.com
